@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Add Movie Record</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        .container {
+            text-align: center;
+            margin-top: 40px;
+        }
+        input, button {
+            margin: 8px 0;
+            padding: 8px;
+            width: 280px;
+        }
+        button {
+            width: auto;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+        fieldset {
+            border: none;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Add Record</h1>
+        <form action="/insert" method="post">
+            <label for="name">Movie Name:</label><br>
+            <input type="text" id="name" name="name" placeholder="Enter the movie name" required><br><br>
+
+            <label for="description">Description:</label><br>
+            <input type="text" id="description" name="description" placeholder="Enter the movie description" required><br><br>
+
+            <label for="imagelink">Image Link:</label><br>
+            <input type="url" id="imagelink" name="imagelink" placeholder="Enter the image link" required><br><br>
+
+            <label for="trailerlink">Trailer Link:</label><br>
+            <input type="url" id="trailerlink" name="trailerlink" placeholder="Enter the trailer link" required><br><br>
+
+            <label for="genre">Genre:</label><br>
+            <input type="text" id="genre" name="genre" placeholder="Enter the movie genre" required><br><br>
+
+            
+                <label for="rating">Rating:</label><br>
+                <input type="radio" name="rating" value="1" > 1
+                <input type="radio" name="rating" value="2"> 2
+                <input type="radio" name="rating" value="3"> 3
+                <input type="radio" name="rating" value="4"> 4
+                <input type="radio" name="rating" value="5"> 5
+                <br><br>
+            
+
+            <button type="submit">Add</button>
+        </form>
+    </div>
+</body>
+</html>

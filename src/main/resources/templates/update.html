@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+<div align="center">
+<h1>Update record</h1>
+<form action="/update" method="post">
+<input type="hidden" name="id" th:value="${movie.id}"><br> <br>
+            <label for="name">Movie Name:</label><br>
+
+            <input type="text" id="name" name="name" placeholder="Enter the movie name" th:value="${movie.name}" required><br><br>
+
+            <label for="description">Description:</label><br>
+            <input type="text" id="description" name="description" placeholder="Enter the movie description" th:value="${movie.description}" required><br><br>
+
+            <label for="imagelink">Image Link:</label><br>
+            <input type="url" id="imagelink" name="imagelink" placeholder="Enter the image link"  th:value="${movie.imagelink}" required><br><br>
+
+            <label for="trailerlink">Trailer Link:</label><br>
+            <input type="url" id="trailerlink" name="trailerlink" placeholder="Enter the trailer link"  th:value="${movie.trailerlink}" required><br><br>
+
+            <label for="genre">Genre:</label><br>
+            <input type="text" id="genre" name="genre" placeholder="Enter the movie genre"  th:value="${movie.genre}" required><br><br>
+
+            
+                <label for="rating">Rating:</label><br>
+                <input type="radio" name="rating" value="1" > 1
+                <input type="radio" name="rating" value="2"> 2
+                <input type="radio" name="rating" value="3"> 3
+                <input type="radio" name="rating" value="4"> 4
+                <input type="radio" name="rating" value="5"> 5
+                <br><br>
+            
+
+            <button type="submit">Add</button>
+</form>
+</div>
+</body>
+</html>
